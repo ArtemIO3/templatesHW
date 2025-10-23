@@ -73,12 +73,13 @@ int main()
 {
 	srand(time(0));
 	Numbers<int, double> obj(10, 2.5);
+	obj.Output();
 	obj.InitRandom();
 	obj.Output();
 	Numbers <int, double>obj1;
 	obj1.SetNumbers(43, 56.7);
-	cout << obj1.GetA() << "\t";
-	cout << obj1.GetB() << endl;
+	cout << "a: " << obj1.GetA() << "\t";
+	cout << "b: " << obj1.GetB() << endl;
 	Numbers <int, double>obj2;
 	obj2.Input(20, 40.6);
 	obj2.Output();
